@@ -8,7 +8,7 @@ keep it company.
 
 Plain HTML/CSS/JS. There is no build step and nothing to install.
 
-**Live:** <https://hydracorps.github.io/AdventCalendar/>
+**Live:** <https://adventcalendar.stephan-schwarz.net/>
 
 ## Files
 
