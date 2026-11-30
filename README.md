@@ -21,6 +21,7 @@ Plain HTML/CSS/JS. There is no build step and nothing to install.
 | `css/styles.css` | The look: candy-cane walls, wings, windows, front door, dialog, animations |
 | `js/calendar.js` | Which window sits where, date locking, dialog, saved progress |
 | `js/scenery.js` | Falling snow, string lights, stars |
+| `.github/workflows/deploy-pages.yml` | Publishes the site to GitHub Pages on every push to `main` |
 
 ## Changing the labels
 
@@ -69,9 +70,9 @@ Test mode saves progress separately from the real calendar and shows a small bad
 
 ## Putting it online
 
-GitHub Pages publishes the site straight from the `main` branch (**Settings → Pages → Source:
-Deploy from a branch**, `main`, `/ (root)`). Every push to `main` updates the live site within a
-minute or two; the **Actions** tab shows each "pages build and deployment" run.
+Every push to `main` publishes the site to GitHub Pages through
+`.github/workflows/deploy-pages.yml`. In the repository, **Settings → Pages → Source** must be
+set to **GitHub Actions**. A deploy can also be started by hand from the **Actions** tab.
 
 > Note: this is a fun gift, not a vault. The date check uses the device clock, and the answers
 > sit in `calendar-data.js` (and in this repository), so anyone who changes their clock or reads
