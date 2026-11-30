@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 30">
+  <!-- a string of fairy lights draped across the top of the window -->
+  <style>
+    .b { animation: twinkle 2.2s ease-in-out infinite; }
+    .b2 { animation-delay: -.55s; } .b3 { animation-delay: -1.1s; } .b4 { animation-delay: -1.65s; }
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) { .b { animation: none; } }
+  </style>
+  <defs>
+    <g id="cap"><rect x="-1.6" y="-.6" width="3.2" height="2.6" rx=".6" fill="#3f5a2c"/></g>
+  </defs>
+  <path d="M0 4Q37.5 24 75 4Q112.5 24 150 4Q187.5 24 225 4Q262.5 24 300 4" fill="none" stroke="#3f5a2c" stroke-width="1.3"/>
+  <g>
+    <g transform="translate(15 10.4)"><circle class="b" cy="5.4" r="6" fill="#ffd84a" opacity=".3"/><use href="#cap"/><ellipse class="b" cy="5.4" rx="2.5" ry="3.5" fill="#ffd84a"/></g>
+    <g transform="translate(37.5 14)"><circle class="b b2" cy="5.4" r="6" fill="#ff5a5a" opacity=".3"/><use href="#cap"/><ellipse class="b b2" cy="5.4" rx="2.5" ry="3.5" fill="#ff5a5a"/></g>
+    <g transform="translate(60 10.4)"><circle class="b b3" cy="5.4" r="6" fill="#7fd0ff" opacity=".3"/><use href="#cap"/><ellipse class="b b3" cy="5.4" rx="2.5" ry="3.5" fill="#7fd0ff"/></g>
+    <g transform="translate(90 10.4)"><circle class="b b4" cy="5.4" r="6" fill="#8ef0a0" opacity=".3"/><use href="#cap"/><ellipse class="b b4" cy="5.4" rx="2.5" ry="3.5" fill="#8ef0a0"/></g>
+    <g transform="translate(112.5 14)"><circle class="b" cy="5.4" r="6" fill="#ffd84a" opacity=".3"/><use href="#cap"/><ellipse class="b" cy="5.4" rx="2.5" ry="3.5" fill="#ffd84a"/></g>
+    <g transform="translate(135 10.4)"><circle class="b b2" cy="5.4" r="6" fill="#ff5a5a" opacity=".3"/><use href="#cap"/><ellipse class="b b2" cy="5.4" rx="2.5" ry="3.5" fill="#ff5a5a"/></g>
+    <g transform="translate(165 10.4)"><circle class="b b3" cy="5.4" r="6" fill="#7fd0ff" opacity=".3"/><use href="#cap"/><ellipse class="b b3" cy="5.4" rx="2.5" ry="3.5" fill="#7fd0ff"/></g>
+    <g transform="translate(187.5 14)"><circle class="b b4" cy="5.4" r="6" fill="#8ef0a0" opacity=".3"/><use href="#cap"/><ellipse class="b b4" cy="5.4" rx="2.5" ry="3.5" fill="#8ef0a0"/></g>
+    <g transform="translate(210 10.4)"><circle class="b" cy="5.4" r="6" fill="#ffd84a" opacity=".3"/><use href="#cap"/><ellipse class="b" cy="5.4" rx="2.5" ry="3.5" fill="#ffd84a"/></g>
+    <g transform="translate(240 10.4)"><circle class="b b2" cy="5.4" r="6" fill="#ff5a5a" opacity=".3"/><use href="#cap"/><ellipse class="b b2" cy="5.4" rx="2.5" ry="3.5" fill="#ff5a5a"/></g>
+    <g transform="translate(262.5 14)"><circle class="b b3" cy="5.4" r="6" fill="#7fd0ff" opacity=".3"/><use href="#cap"/><ellipse class="b b3" cy="5.4" rx="2.5" ry="3.5" fill="#7fd0ff"/></g>
+    <g transform="translate(285 10.4)"><circle class="b b4" cy="5.4" r="6" fill="#8ef0a0" opacity=".3"/><use href="#cap"/><ellipse class="b b4" cy="5.4" rx="2.5" ry="3.5" fill="#8ef0a0"/></g>
+  </g>
+</svg>

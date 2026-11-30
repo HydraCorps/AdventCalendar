@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 124">
+  <!-- a glowing paper advent star hanging on its cord, like in Scandinavian windows -->
+  <style>
+    .sway { animation: sway 6s ease-in-out infinite; transform-origin: 40px 0; }
+    .halo { animation: glow 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes sway { 0%, 100% { transform: rotate(-3.5deg); } 50% { transform: rotate(3.5deg); } }
+    @keyframes glow { 0%, 100% { opacity: .85; transform: scale(1); } 50% { opacity: 1; transform: scale(1.05); } }
+    @media (prefers-reduced-motion: reduce) { .sway, .halo { animation: none; } }
+  </style>
+  <defs>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#fff3c6" stop-opacity=".95"/>
+      <stop offset=".4" stop-color="#ffcf6b" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#ff9a2e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g class="sway">
+    <path d="M40 0v34" stroke="#7a1a1f" stroke-width="1.4"/>
+    <circle class="halo" cx="40" cy="70" r="40" fill="url(#halo)"/>
+    <g stroke="#e39a2e" stroke-width=".7" stroke-linejoin="round">
+      <path d="M40 70 40 36 31.8 58.7Z" fill="#fff4d2"/>
+      <path d="M40 70 40 36 48.2 58.7Z" fill="#f8c56a"/>
+      <path d="M40 70 72.3 59.5 48.2 58.7Z" fill="#fff4d2"/>
+      <path d="M40 70 72.3 59.5 53.3 74.3Z" fill="#f8c56a"/>
+      <path d="M40 70 60 97.5 53.3 74.3Z" fill="#ffe6a6"/>
+      <path d="M40 70 60 97.5 40 84Z" fill="#f0ad48"/>
+      <path d="M40 70 20 97.5 40 84Z" fill="#ffe6a6"/>
+      <path d="M40 70 20 97.5 26.7 74.3Z" fill="#f0ad48"/>
+      <path d="M40 70 7.7 59.5 26.7 74.3Z" fill="#fff4d2"/>
+      <path d="M40 70 7.7 59.5 31.8 58.7Z" fill="#f8c56a"/>
+    </g>
+    <!-- little cut-out holes in the paper, where the light shines through -->
+    <g fill="#fffbe9">
+      <circle cx="40" cy="50" r="1.6"/><circle cx="56" cy="64" r="1.4"/><circle cx="24" cy="64" r="1.4"/>
+      <circle cx="49" cy="82" r="1.4"/><circle cx="31" cy="82" r="1.4"/><circle cx="40" cy="70" r="2.2"/>
+    </g>
+    <!-- tassel -->
+    <path d="M40 84v10" stroke="#c8323a" stroke-width="1.2"/>
+    <path d="M37.5 94h5l1.2 9h-7.4z" fill="#c8323a"/>
+  </g>
+</svg>

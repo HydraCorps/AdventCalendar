@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 94">
+  <!-- the house cat on the windowsill, backlit by the lamp, with a red Christmas bow -->
+  <style>
+    .tail { animation: swish 4.5s ease-in-out infinite; transform-origin: 54px 89px; }
+    .eyes { animation: blink 6s infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes swish { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-14deg); } }
+    @keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 95.5% { transform: scaleY(.1); } }
+    @media (prefers-reduced-motion: reduce) { .tail, .eyes { animation: none; } }
+  </style>
+  <g fill="#2b150d" stroke="#7a3d1a" stroke-width="1">
+    <path class="tail" d="M52 89c14 0 19-14 12-25" fill="none" stroke="#2b150d" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M21 44C11 57 10 79 14 90H57C61 79 60 57 50 44Z"/>
+    <path d="M21 25 21.5 7 33 16.5Z M50 25 49.5 7 38 16.5Z"/>
+    <circle cx="35.5" cy="30" r="15.5"/>
+  </g>
+  <path d="M23.5 20.5 24 11.5 30 16.6Z M47.5 20.5 47 11.5 41 16.6Z" fill="#5a2a1a"/>
+  <g class="eyes">
+    <ellipse cx="29.5" cy="30" rx="2.9" ry="3.5" fill="#ffcf4a"/>
+    <ellipse cx="41.5" cy="30" rx="2.9" ry="3.5" fill="#ffcf4a"/>
+    <ellipse cx="29.5" cy="30.2" rx=".9" ry="2.6" fill="#2b150d"/>
+    <ellipse cx="41.5" cy="30.2" rx=".9" ry="2.6" fill="#2b150d"/>
+  </g>
+  <path d="M33.8 35h3.4l-1.7 2z" fill="#b0664a"/>
+  <g stroke="#8a5a3a" stroke-width=".6" opacity=".7">
+    <path d="M30 37 19 35.5M30 38.5 19.5 40M41 37 52 35.5M41 38.5 51.5 40"/>
+  </g>
+  <!-- bow -->
+  <path d="M35.5 46c-6-5-12-3-11 1s7 3 11-1zM35.5 46c6-5 12-3 11 1s-7 3-11-1z" fill="#c8323a"/>
+  <path d="M34 47l-3 7 3-1 1.5 2 .2-8zM37 47l3 7-3-1-1.5 2-.2-8z" fill="#a51d26"/>
+  <circle cx="35.5" cy="46.4" r="2.2" fill="#e3434a"/>
+  <ellipse cx="28" cy="90" rx="5.5" ry="3" fill="#3a1d12"/>
+  <ellipse cx="43" cy="90" rx="5.5" ry="3" fill="#3a1d12"/>
+</svg>

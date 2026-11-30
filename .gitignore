@@ -1,0 +1,9 @@
+# local Claude Code settings (may hold personal permissions)
+.claude/settings.local.json
+
+# OS / editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+__pycache__/

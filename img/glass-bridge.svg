@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 100">
+  <!-- a Scandinavian advent candle bridge: white painted wood, seven warm little lights -->
+  <style>
+    .halo { animation: breathe 4s ease-in-out infinite; }
+    .glow { animation: breathe 3s ease-in-out infinite; }
+    .glow:nth-of-type(2n) { animation-delay: -1.4s; }
+    .glow:nth-of-type(3n) { animation-delay: -2.2s; }
+    @keyframes breathe { 0%, 100% { opacity: .8; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .halo, .glow { animation: none; } }
+  </style>
+  <defs>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#fff3c6" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#ffcf6b" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#ff9a2e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fffbe6"/>
+      <stop offset=".35" stop-color="#ffe08a" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bulb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffef4"/>
+      <stop offset=".6" stop-color="#ffe9a0"/>
+      <stop offset="1" stop-color="#ffc25a"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" x2="1">
+      <stop offset="0" stop-color="#e8dcc4"/>
+      <stop offset=".4" stop-color="#fffdf6"/>
+      <stop offset="1" stop-color="#d9c9a8"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#eadcc0"/>
+    </linearGradient>
+    <g id="candle">
+      <ellipse cx="0" cy="0" rx="4.8" ry="1.7" fill="#d9a441"/>
+      <rect x="-3" y="-14" width="6" height="14" rx="1" fill="url(#tube)"/>
+      <path d="M0-25c2.6 3.6 3.8 6 3.8 7.8a3.8 3.8 0 0 1-7.6 0c0-1.8 1.2-4.2 3.8-7.8z" fill="url(#bulb)"/>
+    </g>
+  </defs>
+  <ellipse class="halo" cx="85" cy="52" rx="86" ry="46" fill="url(#halo)"/>
+  <circle class="glow" cx="25" cy="65.8" r="11" fill="url(#glow)"/>
+  <circle class="glow" cx="45" cy="53.9" r="11" fill="url(#glow)"/>
+  <circle class="glow" cx="65" cy="42" r="11" fill="url(#glow)"/>
+  <circle class="glow" cx="85" cy="30" r="12" fill="url(#glow)"/>
+  <circle class="glow" cx="105" cy="42" r="11" fill="url(#glow)"/>
+  <circle class="glow" cx="125" cy="53.9" r="11" fill="url(#glow)"/>
+  <circle class="glow" cx="145" cy="65.8" r="11" fill="url(#glow)"/>
+  <!-- the wooden bridge -->
+  <path d="M8 94 85 48 162 94Z M34 94 85 64 136 94Z" fill="url(#wood)" fill-rule="evenodd" stroke="#cdb68c" stroke-width="1" stroke-linejoin="round"/>
+  <rect x="3" y="92" width="164" height="6" rx="2" fill="#f3e8d2" stroke="#cdb68c" stroke-width="1"/>
+  <path d="M85 80.5c-2.6-2.6-6-3.6-6-6.4a3 3 0 0 1 6-.6 3 3 0 0 1 6 .6c0 2.8-3.4 3.8-6 6.4z" fill="#c8323a"/>
+  <g fill="#c8323a">
+    <circle cx="30" cy="85.5" r="1.3"/><circle cx="50" cy="73.6" r="1.3"/><circle cx="70" cy="61.7" r="1.3"/>
+    <circle cx="140" cy="85.5" r="1.3"/><circle cx="120" cy="73.6" r="1.3"/><circle cx="100" cy="61.7" r="1.3"/>
+  </g>
+  <use href="#candle" x="25" y="83.8"/>
+  <use href="#candle" x="45" y="71.9"/>
+  <use href="#candle" x="65" y="60"/>
+  <use href="#candle" x="85" y="48"/>
+  <use href="#candle" x="105" y="60"/>
+  <use href="#candle" x="125" y="71.9"/>
+  <use href="#candle" x="145" y="83.8"/>
+</svg>
