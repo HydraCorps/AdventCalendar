@@ -36,9 +36,7 @@ Each day in `calendar-data.js` points at a label and gives the answer:
 - To swap two days, swap their `image`, `answer` and `note`.
 - A new label can be any image (JPG, PNG, WebP); save it in `labels/` and point the day at it.
 
-The collection has 22 different questions, so two come back once: "Welke droom wil jij nog
-najagen?" (days 4 and 20) and "Wat is het spontaanste dat je ooit hebt gedaan?" (days 6 and 22).
-The second time, the note says "Déjà vu!".
+All 24 labels are different questions.
 
 ## Rules of the calendar
 
