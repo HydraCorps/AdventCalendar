@@ -83,6 +83,27 @@
     svg.innerHTML = `<path class="wire" d="${wire}"/>${hooks}${bulbs}`;
   }
 
+  /* ---------- Village: fit the far reindeer walk to the visible scene ---------- */
+  // The village SVG scales with its height (viewBox centred on x=720, 320 high), so how much
+  // of the landscape shows depends on the screen width. The herd (about 180 wide) walks in
+  // from just past the right edge to just past the left one, always at the same pace.
+  function fitVillage() {
+    const village = document.querySelector('.village');
+    const svg = village && village.querySelector('svg');
+    if (!svg) return;
+    const { width, height } = svg.getBoundingClientRect();
+    if (!width || !height) return;
+    const half = (width * 320) / height / 2;
+    const from = Math.round(720 + half + 20);
+    const to = Math.round(720 - half - 200);
+    const seconds = Math.round((from - to) / 5.4);
+    if (village.dataset.walk === `${from}/${to}`) return;
+    village.dataset.walk = `${from}/${to}`;
+    village.style.setProperty('--walk-from', `${from}px`);
+    village.style.setProperty('--walk-to', `${to}px`);
+    village.style.setProperty('--walk-time', `${seconds}s`);
+  }
+
   /* ---------- Snow ---------- */
   function startSnow() {
     const canvas = document.getElementById('snow');
@@ -156,5 +177,7 @@
   makeStars();
   buildLights();
   window.addEventListener('resize', debounce(buildLights, 150));
+  fitVillage();
+  window.addEventListener('resize', debounce(fitVillage, 150));
   startSnow();
 })();

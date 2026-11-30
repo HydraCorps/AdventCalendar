@@ -1132,7 +1132,11 @@ button { font: inherit; }
 
 /* distant reindeer on the hills: hazier, slower */
 .far-herd { filter: saturate(.6) brightness(1.06) contrast(.9); }
-.far-walk { animation: far-walk 320s linear infinite; animation-delay: -150s; }
+/* --walk-from/--walk-to/--walk-time are fitted to the visible part of the scene by js/scenery.js */
+.far-walk {
+  animation: far-walk var(--walk-time, 320s) linear infinite;
+  animation-delay: calc(var(--walk-time, 320s) * -.47);
+}
 .far-calf .rd-leg { animation-duration: .8s; }
 .far-calf .rd-leg--ff,
 .far-calf .rd-leg--bn { animation-delay: -.8s; }
@@ -1503,8 +1507,8 @@ button { font: inherit; }
   to { transform: translateX(100vw); }
 }
 @keyframes far-walk {
-  from { transform: translateX(1520px); }
-  to { transform: translateX(-200px); }
+  from { transform: translateX(var(--walk-from, 1520px)); }
+  to { transform: translateX(var(--walk-to, -200px)); }
 }
 /* head down in the snow most of the time, now and then a look around */
 @keyframes rd-graze {
